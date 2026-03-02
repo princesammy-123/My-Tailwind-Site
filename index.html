@@ -7,22 +7,43 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
 </head>
-<body class="bg-white dark:bg-gray-900 toggleDark()">
-    <nav class="sticky top-0 z-50 bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-700">
+<body class="bg-white dark:bg-gray-900 toggleDark('dark')">
+    <header>
+        <button id="toggle-btn" class="group p-2 border rounded-md dark:bg-gray-800 transition-colors">
+            <span class="dark:hidden">☀️ Light Mode</span>
+            <span class="hidden dark:inline">🌙 Dark Mode</span>
+        </button>
+      <nav class="sticky top-0 z-50 bg-white dark:bg-gray-900 border border-b border-gray-400 dark:border-gray-700">
         <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
             <button class="flex flex-col justify-around h-6 w-6 group md:hidden">
-            <span class="block h-0.5 w-full bg-white rounded-full transition-all"></span>
-            <span class="block h-0.5 w-full bg-white rounded-full transition-all"></span>
-            <span class="block h-0.5 w-full bg-white rounded-full transition-all"></span>
+            <span class="block h-0.5 w-full bg-black rounded-full transition-all"></span>
+            <span class="block h-0.5 w-full bg-black rounded-full transition-all"></span>
+            <span class="block h-0.5 w-full bg-black rounded-full transition-all"></span>
             </button>
-            <span class="font-bold text-xl text-white">PrinceSamuel</span>
+            <span class="font-bold text-xl">PrinceSamuel</span>
             <div class="bg-blue-500 text-white px-4 py-2 rounded-md">Get Started</div>
-            <ul class="flex md:flex gap-12 text-white hidden md:flex">
+            <ul class="flex md:flex gap-12 hidden md:flex">
                 <li><a href="#features">Features</a></li>
                 <li><a href="#pricing">Pricing</a></li>
                 <li><a href="#about">About</a></li>
             </ul>
         </div>
-    </nav>
+       </nav>
+    </header>
+    <main>
+        <div class="hero-section">
+            <span class="bg-indigo-500 text-indigo-700 rounded-full px-3 py-1 text-xs font-semibold">The technology of tomorrow</span>
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-black leading-tight">Technology You Can See</h1>
+                <p class="text-lg md:text-xl text-gray-500 dark:text-gray-400 max-w-2xl ms-auto">Experience the future of web development with our cutting-edge tools and frameworks.</p>
+               <section class="py-20 md:py-32 px-6 text-center">
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <button class="px-6 py-3 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition-colors">Get Started Free</button>
+                    </div>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <button class="px-6 py-3 bg-gray-200 text-gray-800 rounded-md hover:bg-gray-300 transition-colors dark:bg-gray-700 dark:text-white dark:hover:bg-gray-600">View Others</button>
+                    </div>
+                </section>
+        </div>
+    </main>
 </body>
 </html>
